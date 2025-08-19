@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon Search App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>Pokemon Search App</h1>
+    <div class="container">
+        
+        <form role="search" id="search-form">
+            <lable for="search-input">Search for Pokemon Name or ID</lable>
+            <input type="text" name="Pokemon" id="search-input" required>
+            <button type="button" id="search-button"class="btn btn-info">Search</button>
+
+        </form>
+        <div class="output">
+            <div class="top-container">
+                <div class="name-and-id">
+                    <span id="pokemon-name"></span>
+                    <span id="pokemon-id"></span>
+                </div>
+                <div class="size">
+                    <span id="weight"></span>
+                    <span id="height"></span>
+                </div>
+                <div id="sprite-container" class="sprite-container"></div>
+                <div id="types"></div>
+            </div>
+            <div class="bottom-container">
+                <table>
+                    <tbody>
+                        <tr>
+                            <th>Base</th>
+                            <th>Stats</th>
+                        </tr>
+                        <tr>
+                            <td>HP:</td>
+                            <td id="attack"></td>
+                        </tr>
+                        <tr>
+                            <td>Defence</td>
+                            <td id="defence"></td>
+                        </tr>
+                        <tr>
+                            <td>Sp Defence</td>
+                            <td id="special-defence"></td>
+                        </tr>
+                        <tr>
+                            <td>Speed</td>
+                            <td id="speed" class="speed"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
